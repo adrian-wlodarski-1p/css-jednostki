@@ -1,0 +1,105 @@
+/* BASIC ELEMENTS */
+
+html {
+	display: block;
+	padding: 3vmin;
+	font-size: 16px;
+	font-family: sans-serif;
+	color: #310000;
+	background: #FFEEEE;
+}
+
+h1 {
+    display: block;
+    font-size: 2em;
+    margin-top: 0.4em;
+    margin-bottom: 0.7em;
+    font-weight: bold;
+}
+
+.ntm {
+	/* no top margin */
+	margin-top: 0em;
+}
+
+p {
+    display: block;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+img {
+	background: none;
+	max-width: 6%;
+	position: relative;
+    top: 7px;
+}
+
+
+
+
+
+/* LISTS AND TABLES */
+
+ul {
+    display: block;
+    list-style-type: disc;
+    padding-left: 40px; /* indentation */
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+li {
+    display: list-item;
+}
+
+table {
+    display: table;
+    text-indent: initial;
+}
+
+tr {
+    display: table-row;
+	border-style: inherit;
+}
+
+td {
+    display: table-cell;
+	border: 2px solid black;
+    padding: 3px;
+    text-align: inherit;
+}
+
+th {
+    display: table-cell;
+	border: 2px solid black;
+    padding: 3px;
+	font-weight: bold;
+    text-align: center;
+}
+
+.center {
+	text-align: center;
+}
+
+
+
+
+
+/* FORMATTING */
+
+a:link, a:visited, a:focus {
+	color: red;
+	text-decoration: none;
+}
+
+a:hover, a:active {
+	color: green;
+	text-decoration: none;
+}
+
+code, var
+{
+	display: inline;
+	font-family: monospace;
+}

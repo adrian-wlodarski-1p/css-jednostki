@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Adrian Włodarski">
+    <meta name="keywords" content="css,units,jednostki,adrian">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Jednostki Względne</title>
+	<link rel="stylesheet" href="../styles/reset.css">
+	<link rel="stylesheet" href="../styles/style.css">
+  </head>
+  <body>
+	<a href="../index.html">Powrót do strony głównej</a>
+	<h1>Jednostki absolutne</h1>
+	<p>Jednostki względne określają długość względem innej właściwości. Lepiej się one skalują się między różnymi urządzeniami od jednostek absolutnych.</p>
+	<table>
+		<tr>	<th>Jednostka</th>						<th>Opis</th>																		</tr>
+		<tr>	<td class="center"><var>em</var></td>	<td>Względem wielkości czcionki obecnego elementu.</td>								</tr>
+		<tr>	<td class="center"><var>ex</var></td>	<td>Względem wysokości małego "x".</td>												</tr>
+		<tr>	<td class="center"><var>ch</var></td>	<td>Względem szerokości znaku "0".</td>												</tr>
+		<tr>	<td class="center"><var>rem</var></td>	<td>Względem wielkości czcionki znacznika głównego (<code>&lt;html&gt;</code>)</td>	</tr>
+		<tr>	<td class="center"><var>vw</var></td>	<td>Względem 1% szerokości okna.</td>												</tr>
+		<tr>	<td class="center"><var>vh</var></td>	<td>Względem 1% wysokości okna.</td>												</tr>
+		<tr>	<td class="center"><var>vmin</var></td>	<td>Względem 1% szerokości lub wysokości okna, w zależności co mniejsze.</td>		</tr>
+		<tr>	<td class="center"><var>vmax</var></td>	<td>Względem 1% szerokości lub wysokości okna, w zależności co większe.</td>		</tr>
+		<tr>	<td class="center"><var>%</var></td>	<td>Względem elementu-rodzica.</td>													</tr>
+	</table><br>
+	
+	<p>Spróbuj zmienić szerokość lub wysokość okna i zobacz, co się stanie.</p>
+	<table>
+		<tr>	<th>Jednostka</th>								<th>Wielkość czcionki</th>			</tr>
+		<tr>	<td class="center"><var>1em</var></td>			<td style="font-size: 1em">A</td>	</tr>
+		<tr>	<td class="center"><var>1ex</var></td>			<td style="font-size: 1ex">A</td>	</tr>
+		<tr>	<td class="center"><var>1ch</var></td>			<td style="font-size: 1ch">A</td>	</tr>
+		<tr>	<td class="center"><var>1rem</var></td>			<td style="font-size: 1rem">A</td>	</tr>
+		<tr>	<td class="center"><var>1vw</var></td>			<td style="font-size: 1vw">A</td>	</tr>
+		<tr>	<td class="center"><var>1vh</var></td>			<td style="font-size: 1vh">A</td>	</tr>
+		<tr>	<td class="center"><var>1vmin</var></td>		<td style="font-size: 1vmin">A</td>	</tr>
+		<tr>	<td class="center"><var>1vmax</var></td>		<td style="font-size: 1vmax">A</td>	</tr>
+		<tr>	<td class="center"><var>100% (16px)</var></td>	<td style="font-size: 100%">A</td>	</tr>
+	</table>
+  </body>
+ </html>
